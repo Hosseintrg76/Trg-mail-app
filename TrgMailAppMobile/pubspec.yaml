@@ -42,3 +42,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/trg_icon.png
+    
+dependency_overrides:
+  intl: any
+  http: any
